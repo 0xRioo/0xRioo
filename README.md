@@ -13,3 +13,5 @@ Student at SMU. I build Roblox games, web apps and AI tools, working with AI cod
 - **Ticket Control** · My own task board: Claude works through a queue of tickets on my PC while I steer it from my phone.
 
 Most of my code is private. This page lists what I've built.
+
+Find me on X: [@N1gelStephens](https://x.com/N1gelStephens)
